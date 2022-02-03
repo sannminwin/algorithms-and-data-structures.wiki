@@ -7,7 +7,7 @@
 6. Sublist Search (Search a linked list in another list)
 7. Fibonacci Search
 8. The Ubiquitous Binary Search
-9. Recursive program to linearly search an element in a give array
+9. Recursive program to linearly search an element in a given array
 10. Recursive function to do substring search
 11. Unbonded Binary Search (Find the point where a monotonically increasing function becomes positive first time)
 
@@ -21,7 +21,7 @@ Search a linked list in another list
 
 ## Fibonacci Search
 ## The Ubiquitous Binary Search
-## Recursive program to linearly search an element in a give array
+## Recursive program to linearly search an element in a given array
 ## Recursive function to do substring search
 ## Unbonded Binary Search
 Find the point where a monotonically increasing function becomes positive first time
