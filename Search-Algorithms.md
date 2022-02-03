@@ -18,7 +18,7 @@ The algorithm goes from the leftmost (or starting) element and continues searchi
 
 If the element is found, we will return the position (or index) of the element. If the element we are looking for doesn't exist in the list, we generally return -1.
 
-Implementation of Linear Search in JavaScript ###
+### Implementation of Linear Search in JavaScript
 We can traverse through the given list using a for loop. Let's look at the implementation of Linear Search:
 ```javascript
 function linearSearch(arr, key){
