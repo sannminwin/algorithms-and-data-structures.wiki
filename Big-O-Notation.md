@@ -27,6 +27,7 @@ function sum() {
  return sum;
 }
 ```
+Let’s list down all the statements along with their execution count:
 
 | Operations | Num of Executions |
 | -----------| ----------------- |
@@ -35,6 +36,5 @@ function sum() {
 | sum += i; | 5 |
 | return sum  | 1 |
 
-Let’s list down all the statements along with their execution count:
 
 
